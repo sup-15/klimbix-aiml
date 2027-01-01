@@ -6,3 +6,4 @@ This repository contains my python programs:
 - DAY 3
 - DAY 4
 - DAY 5
+- DAY 6 (It was to create a repository and upload and commit changes)
